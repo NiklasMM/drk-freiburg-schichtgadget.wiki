@@ -1,5 +1,5 @@
 # Arbeitskreis Rettungsdienst Freiburg
-(Zur Versionshistory mit Liste der Änderungen geht es [hier](Changelog)
+(Zur Versionshistory mit Liste der Änderungen geht es [[hier|Changelog]].)
 ## Schichtgadget für Google Calendar
 
 ### Was kann das Schichtgadget?
