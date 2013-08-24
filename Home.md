@@ -28,3 +28,10 @@ Dort sind jeweils nur die für den Wochentag passenden Schichten verfügbar, dah
 Wenn ihr dann auf "Eintragen" klickt, öffnet sich ein neuer Termin, in dem schon alle Infromationen enthalten sind:
 
 ![Eine neue Schicht anlegen](http://www.niklas-meinzer.de/drk/img/add_event.png)
+
+Der muss dann nur noch mit einem Klick auf "Speichern" bestätigt werden und fertig!
+
+**ACHTUNG:** Ich versuche die Schichtzeiten immer aktuell zu halten, übernehme aber keine Garantie. Ein Blick auf den Wochenplan zur Kontrolle lohnt sich also manchmal ;)
+
+### Feedback
+Fragen, Anregungen, Lob und rüde Beleidigungen einfach per Mail an mich. Mailadresse siehe Mitgliederliste.
