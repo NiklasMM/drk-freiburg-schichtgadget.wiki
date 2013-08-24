@@ -1,0 +1,1 @@
+Welcome to the drk-freiburg-schichtgadget wiki!
