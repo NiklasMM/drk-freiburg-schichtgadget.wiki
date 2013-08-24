@@ -12,7 +12,8 @@ Die Nutzung des Schichtgadgets lohnt sich eigenlich nur für Leute, die sowieso 
 auf die meißten Leute mit Android Handys zutreffen.
 
 ### Installation
-Um das Gadget zu installieren, muss man in seinen Googleaccount eingeloggt sein und den folgenden Link aufrufen
+Um das Gadget zu installieren, muss man in seinen Googleaccount eingeloggt sein und den folgenden Link aufrufen: [https://www.google.com/calendar/render?gadgeturl=https://raw.github.com/NiklasMM/drk-freiburg-schichtgadget/master/DRK_Schichtgadget.xml](https://www.google.com/calendar/render?gadgeturl=https://raw.github.com/NiklasMM/drk-freiburg-schichtgadget/master/DRK_Schichtgadget.xml)
+
 Dann sollte folgendes Fester zu sehen sein:
 
 ![Bei der Installation erscheint ein Popup.](http://www.niklas-meinzer.de/drk/img/popup.png)
