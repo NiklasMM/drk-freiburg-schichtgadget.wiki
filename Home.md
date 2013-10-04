@@ -12,7 +12,9 @@ Das AK RD Schichtgadget nimmt es den Google Kalender Nutzern unter euch ab, die 
 Die Nutzung des Schichtgadgets lohnt sich eigenlich nur für Leute, die sowieso schon den Google Kalender benutzen. Dies sollte zum Beispiel 
 auf die meißten Leute mit Android Handys zutreffen.
 
-### Installation
+### Installation (und Update)
+**Hinweis: Das Gadget aktualisiert sich nach einem Update nicht automatisch. Sattdessen muss es einfach entfernt und neu hinzugefügt werden.**
+
 Um das Gadget zu installieren, muss man in seinen Googleaccount eingeloggt sein und den folgenden Link aufrufen: [https://www.google.com/calendar/render?gadgeturl=https://raw.github.com/NiklasMM/drk-freiburg-schichtgadget/master/DRK_Schichtgadget.xml](https://www.google.com/calendar/render?gadgeturl=https://raw.github.com/NiklasMM/drk-freiburg-schichtgadget/master/DRK_Schichtgadget.xml)
 
 Dann sollte folgendes Fester zu sehen sein:
