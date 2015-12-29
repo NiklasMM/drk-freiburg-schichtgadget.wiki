@@ -1,5 +1,11 @@
 Hier könnt ihr nachvollziehen, wann es neue Versionen gegeben hat und was sich geädert hat.
 [[Zurück zur Hauptseite.|Home]]
+### 29.12.2015
+* Veränderte Zeiten der RTW Schichten am 01.01.2016
+* Veränderte Schichtkürzel der RTW Schichten auf RW1
+* Veränderte Fahrzeuge einiger KTW Schichten
+* Automatische Schaltjahrerkennung
+
 ### 24.07.2014
 * Geänderte Zeiten in einigen KTW Schichten
 
