@@ -19,11 +19,11 @@ Um das Gadget zu installieren, muss man in seinen Googleaccount eingeloggt sein 
 
 Dann sollte folgendes Fester zu sehen sein:
 
-![Bei der Installation erscheint ein Popup.](http://www.niklas-meinzer.de/drk/img/popup.png)
+![Bei der Installation erscheint ein Popup.](http://niklas-meinzer.de/files/gadget/1.png)
 
 Nach einem Klick auf "Ja" integriert sich das Gadget dann in die rechte Seitenleiste:
 
-![Das Gadget hat sich in die Seitenleiste integriert](http://www.niklas-meinzer.de/drk/img/gadget_added.png)
+![Das Gadget hat sich in die Seitenleiste integriert](http://niklas-meinzer.de/files/gadget/2.png)
 
 ### Bedienung
 Wenn der neue Monatsplan kommt müsst ihr dann nur noch für jede Schicht, die ihr fahrt das Datum einstellen, den Fahrzeugtyp auswählen 
@@ -31,7 +31,7 @@ und die entsprechende Schicht aus den Dropdownmenü auswählen.
 Dort sind jeweils nur die für den Wochentag passenden Schichten verfügbar, daher muss bei Feiertagen zusätzlich der Haken bei "Feiertag" gesetzt werden.
 Wenn ihr dann auf "Eintragen" klickt, öffnet sich ein neuer Termin, in dem schon alle Infromationen enthalten sind:
 
-![Eine neue Schicht anlegen](http://www.niklas-meinzer.de/drk/img/add_event.png)
+![Eine neue Schicht anlegen](http://niklas-meinzer.de/files/gadget/3.png)
 
 Der muss dann nur noch mit einem Klick auf "Speichern" bestätigt werden und fertig!
 
